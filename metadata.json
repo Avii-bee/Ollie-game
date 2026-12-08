@@ -1,0 +1,6 @@
+{
+  "name": "Ollie: Phone-Hop Adventure",
+  "description": "A vibrant 2D pixel platformer where Ollie races across four themed worlds, dodges hazards, uncovers hidden routes, collects Find X10 Pro smartphones, and unlocks cosmetic skins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
